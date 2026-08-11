@@ -61,7 +61,7 @@ Power BI · Tableau · Excel
 
 **Data & platforms**
 
-PostgreSQL · Docker · VS Code · DBeaver · pipelines
+PostgreSQL · Docker · VS Code · DBeaver · pipelines · Talend · Pentaho · dbt · BigQuery (GCP)
 
 **Automation & AI-assisted workflow**
 
