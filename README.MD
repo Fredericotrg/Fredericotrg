@@ -14,17 +14,23 @@ Senior BI & Analytics professional with **10+ years** of experience in multinati
 
 ---
 
+
+
 ## Domains
 
-| Domain | What it delivers |
-|--------|------------------|
-| **BI & Analytics** | Executive reporting, KPIs and decision support for commercial, ops and planning teams |
-| **Data engineering** | Pipelines, modelling and integration from ERP / ecommerce / logistics sources into analytical layers |
-| **Supply Chain & Logistics** | Freight, network, inventory and DC analytics — cost, service and capacity trade-offs |
-| **Knowledge systems** | Document RAG demos: semantic search over professional knowledge with source-aware retrieval |
-| **Automation** | n8n workflows and AI-assisted tooling that remove manual reporting friction |
+
+| Domain                       | What it delivers                                                                                     |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------- |
+| **BI & Analytics**           | Executive reporting, KPIs and decision support for commercial, ops and planning teams                |
+| **Data engineering**         | Pipelines, modelling and integration from ERP / ecommerce / logistics sources into analytical layers |
+| **Supply Chain & Logistics** | Freight, network, inventory and DC analytics — cost, service and capacity trade-offs                 |
+| **Knowledge systems**        | Document RAG demos: semantic search over professional knowledge with source-aware retrieval          |
+| **Automation**               | n8n workflows and AI-assisted tooling that remove manual reporting friction                          |
+
 
 ---
+
+
 
 ## Selected Results
 
@@ -37,17 +43,23 @@ Senior BI & Analytics professional with **10+ years** of experience in multinati
 
 ---
 
+
+
 ## Featured Work
 
-| Project | Focus |
-|---------|--------|
-| [Portfolio site](https://fredericotrg.github.io/portfolio/) | Public case studies, stack and contact |
-| [PBI-Projects](https://github.com/Fredericotrg/PBI-Projects) | Power BI demos and data visualization |
-| [Python-ML_DS](https://github.com/Fredericotrg/Python-ML_DS) | Credit Score ML, Lotomania (DE + DS + FastAPI) |
-| [N8N-AI_Agents](https://github.com/Fredericotrg/N8N-AI_Agents) | n8n / LangChain agent workflows |
-| [SQL-Postgres](https://github.com/Fredericotrg/SQL-Postgres) | PostgreSQL patterns, Brazil geo dimensions (`md_dim`) |
+
+| Project                                                        | Focus                                                 |
+| -------------------------------------------------------------- | ----------------------------------------------------- |
+| [Portfolio site](https://fredericotrg.github.io/portfolio/)    | Public case studies, stack and contact                |
+| [PBI-Projects](https://github.com/Fredericotrg/PBI-Projects)   | Power BI demos and data visualization                 |
+| [Python-ML_DS](https://github.com/Fredericotrg/Python-ML_DS)   | Credit Score ML, Lotomania (DE + DS + FastAPI)        |
+| [N8N-AI_Agents](https://github.com/Fredericotrg/N8N-AI_Agents) | n8n / LangChain agent workflows                       |
+| [SQL-Postgres](https://github.com/Fredericotrg/SQL-Postgres)   | PostgreSQL patterns, Brazil geo dimensions (`md_dim`) |
+
 
 ---
+
+
 
 ## Tech Stack
 
@@ -76,6 +88,8 @@ SAP · TOTVS · VTEX · Google Analytics · WMS · TMS · routing tools
 AutoCAD (plant & distribution-center layouts)
 
 ---
+
+
 
 ## How I Think About Analytics
 
