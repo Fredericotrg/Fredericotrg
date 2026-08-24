@@ -4,7 +4,7 @@
 
 Knowledge management professional turning data into decisions across Sales, Operations, Planning, Supply Chain, Logistics and Market Research. AI assists the workflow.
 
-[Portfolio](https://fredericotrg.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ftrgdata) · [GitHub](https://github.com/Fredericotrg)
+[Portfolio](https://fredericotrg.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ftrgdata) · [Lattes](https://lattes.cnpq.br/5441743608527347) · [GitHub](https://github.com/Fredericotrg)
 
 ---
 
@@ -109,4 +109,4 @@ AutoCAD (plant & distribution-center layouts)
 
 Open to conversations with recruiters and partners in BI, Analytics and Supply Chain.
 
-[Portfolio](https://fredericotrg.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ftrgdata) · [GitHub](https://github.com/Fredericotrg)
+[Portfolio](https://fredericotrg.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ftrgdata) · [Lattes](https://lattes.cnpq.br/5441743608527347) · [GitHub](https://github.com/Fredericotrg)
