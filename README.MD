@@ -10,7 +10,7 @@ Knowledge management professional turning data into decisions across Sales, Oper
 
 ## Executive Summary
 
-Senior BI & Analytics professional with **10+ years** of experience in multinationals, retail and consulting (consumer goods, food, chemical, paper, energy and technology). Builds analytical solutions and executive dashboards with **SQL, Python, Power BI, DAX, M and VBA**, evolving into data pipelines on **PostgreSQL** with reproducible environments (**Docker**) and process automation (**n8n**). Integrates ERPs (**SAP**, **TOTVS**), ecommerce (**VTEX**, Google Analytics) and logistics systems (**WMS**, **TMS**, routing). Industrial Engineering background with **AutoCAD** for plant and DC layouts. Uses AI-assisted development to accelerate delivery while keeping modelling, data quality and business fit under human ownership.
+Senior BI & Analytics professional with **10+ years** of experience in multinationals, retail and consulting (consumer goods, food, chemical, paper, energy and technology). Builds analytical solutions and executive dashboards with **SQL, Python, Power BI, DAX, M and VBA**, evolving into data pipelines on **PostgreSQL** with reproducible environments (**Docker**) and process automation (**n8n**). Integrates ERPs (**SAP**, **TOTVS**), ecommerce (**VTEX**, Google Analytics) and logistics systems (**WMS**, **TMS**, routing). Industrial Engineering background with **AutoCAD** for plant and DC layouts. Uses AI-assisted development to accelerate delivery while keeping modelling, data quality and business fit under human ownership. Since September 2026, working as **Cellar Staff** at **The Dean Hotels** (Dublin) while studying English part-time at NED College.
 
 ---
 
